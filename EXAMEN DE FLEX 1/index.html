@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Sistema de gestión tecnológica </title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+            <div class="encabezado">
+                <h1>GESTIÓN TI</h1>
+                <p>Panel administrativo</p>
+            </div>
+            <nav class="menu">
+                <a href="#" class="activo">🏠 Inicio</a>
+                <a href="#">👥 Usuarios</a>
+                <a href="#">💻 Equipos</a>
+                <a href="#">📊 Reportes</a>
+                <a href="#">🔧 Mantenimiento</a>
+                <a href="#">⚙️ Configuración</a>
+            </nav>
+            <div class="menu-texto">
+                <p>APSTI GAC - Sistema de Gestión TI</p>
+                <p>Versión 1.0</p>
+            </div>
+        </aside>
+        <!-- CONTENIDO PRINCIPAL-->
+        <main class="contenido">
+            <header>
+                <div>
+                    <h1>Panel de Administración</h1>
+                    <p>Bienvenido al sistema de gestión tecnológica</p>
+                </div>
+                <div class="usuario-panel">
+                    <div class="circulo-azul">AD</div>
+                    <div class="usuario-texto">
+                        <strong>Administrador</strong>
+                        <p>Soporte TI</p>
+                    </div>
+                </div>
+            </header>
+            <h2>Resumen general</h2>
+            <p>Desde este panel puedes supervisar los equipos informáticos y las incidencias técnicas.</p>
+            <section class="cajas">
+                <div class="tarjeta azul">
+                    <div class="icono">💻</div>
+                    <p>Total de equipos</p>
+                    <h2>120</h2>
+                    <small>Equipos registrados</small>
+                </div>
+                <div class="tarjeta verde">
+                    <div class="icono">✔</div>
+                    <p>Equipos operativos</p>
+                    <h2>95</h2>
+                    <small>En funcionamiento</small>
+                </div>
+                <div class="tarjeta rojo">
+                    <div class="icono">🔧</div>
+                    <p>En mantenimiento</p>
+                    <h2>15</h2>
+                    <small>Requieren atención</small>
+                </div>
+                <div class="tarjeta morado">
+                    <div class="icono">💾</div>
+                    <p>Equipos obsoletos</p>
+                    <h2>16</h2>
+                    <small>Equipos antiguos</small>
+                </div>
+                <div class="tarjeta naranja">
+                    <div class="icono">⚠️</div>
+                    <p>Incidencias pendientes</p>
+                    <h2>10</h2>
+                    <small>Por resolver</small>
+                </div>
+            </section>
+            <strong>Últimos equipos registrados</strong>
+            <br>
+            <!-- TABLA -->
+            <section class="contenedor">
+                <table class="tabla">
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Fecha de Ingreso</th>
+                            <th>Equipo</th>
+                            <th>Área</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>EQ-001</td>
+                            <td>15/03/2025</td>
+                            <td>Computadora Dell</td>
+                            <td>Administración</td>
+                            <td><span class="estado operativo">Operativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>EQ-002</td>
+                            <td>20/06/2026</td>
+                            <td>Laptop HP</td>
+                            <td>Contabilidad</td>
+                            <td><span class="estado mantenimiento">Mantenimiento</span></td>
+                        </tr>
+                        <tr>
+                            <td>EQ-003</td>
+                            <td>10/01/2025</td>
+                            <td>Computadora Lenovo</td>
+                            <td>Informática</td>
+                            <td><span class="estado operativo">Operativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>EQ-004</td>
+                            <td>05/08/2026</td>
+                            <td>Impresora Epson</td>
+                            <td>Secretaría</td>
+                            <td><span class="estado pendiente">Pendiente</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- PIE DE PAGINA -->
+            <footer class="pie-pagina">
+                <br>
+                <p>©2026 DANY MAQUERA APSTI - Todos los derechos reservados.</p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
