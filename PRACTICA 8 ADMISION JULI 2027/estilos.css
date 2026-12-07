@@ -9,7 +9,7 @@
     --azul-medio: #0d4f5c;
     --verde-esmeralda: #136f80;
     --verde-claro: #39CCCC;
-    --dorado: #39CCCC;
+    --dorado: #77f3f3;
     --dorado-claro: #66dddd;
     --texto-oscuro: #1e293b;
     --texto-suave: #475569;
@@ -62,8 +62,6 @@ img {
 .seccion-cabecera.clara p {
     color: var(--blanco);
 }
-
-/* 1. Encabezado */
 .header {
     background: linear-gradient(90deg, #051f24 0%, var(--azul-medio) 55%, var(--verde-esmeralda) 100%);
     color: var(--blanco);
