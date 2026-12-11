@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admisión 2027 - IESP Público Juli</title>
+    <!-- CDN Tailwind v4 -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+</head>
+<!-- 1 colores -->
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- 2 para manejar la opacidad /100 -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <!-- 5 ancho y alto margin padding -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- 8 flex -->
+            <div class="flex justify-between items-center h-20">
+                <!-- 17 group - grupos -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <!-- 13 transition cambio de color cuando pasamos con el mouse -->
+                    <img src="imagen/logo.png" alt="Logo IESP Juli" class="h-12 w-12 object-contain group-hover:scale-105 transition">
+                    <div>
+                        <!-- 6 tamaño de fuentes -->
+                        <h2 class="text-lg font-extrabold text-blue-950 leading-tight">IESP PÚBLICO JULI</h2>
+                        <span class="text-xs font-bold tracking-wider text-amber-600 uppercase">Admisión 2027</span>
+                    </div>
+                </a>
+
+                <input type="checkbox" id="menu-toggle" class="peer hidden">
+                <label for="menu-toggle" class="md:hidden text-2xl text-slate-700 cursor-pointer p-2 rounded-lg hover:bg-slate-100" aria-label="Abrir menú">
+                    ☰
+                </label>
+
+                <!-- 10 responsive -->
+                <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600" aria-label="Menú principal">
+                    <a href="#inicio" class="hover:text-blue-700 transition">Inicio</a>
+                    <a href="#nosotros" class="hover:text-blue-700 transition">Nosotros</a>
+                    <a href="#carreras" class="hover:text-blue-700 transition">Carreras profesionales</a>
+                    <a href="#requisitos" class="hover:text-blue-700 transition">Requisitos</a>
+                    <a href="#contacto" class="hover:text-blue-700 transition">Contacto</a>
+                    <!-- 12 border radius -->
+                    <a href="#contacto" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 py-2.5 rounded-full shadow-sm transition transform hover:scale-105">
+                        Inscríbete ahora
+                    </a>
+                </nav>
+                <!-- 1 colores / 2 para manejar la opacidad /100 -->
+                <nav class="peer-checked:flex hidden md:hidden flex-col items-center text-center gap-3 absolute top-20 left-0 w-full bg-white border-b border-sky-200 p-6 shadow-lg text-sm font-semibold">
+                    <a href="#inicio" class="w-full py-2 text-black hover:text-slate-700 transition-colors">Inicio</a>
+                    <a href="#nosotros" class="w-full py-2 text-black hover:text-slate-700 transition-colors">Nosotros</a>
+                    <a href="#carreras" class="w-full py-2 text-black hover:text-slate-700 transition-colors">Carreras profesionales</a>
+                    <a href="#requisitos" class="w-full py-2 text-black hover:text-slate-700 transition-colors">Requisitos</a>
+                    <a href="#contacto" class="w-full py-2 text-black hover:text-slate-700 transition-colors">Contacto</a>
+                    <!-- 12 border radius -->
+                    <a href="#contacto" class="w-full bg-sky-500 hover:bg-sky-600 text-center text-white font-bold py-2.5 rounded-full mt-2 transition-colors">
+                        Inscríbete ahora
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- 3 linear de donde empieza hasta donde termina combinaciones -->
+        <section id="inicio" class="relative bg-[url('imagen/fondo.png')] bg-cover bg-center text-white py-16 md:py-24">
+            <!-- 2 para manejar la opacidad /100 -->
+            <div class="absolute inset-0 bg-gradient-to-br from-blue-950/90 via-blue-900/85 to-slate-900/90" aria-hidden="true"></div>
+            <!-- 9 grid -->
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-center md:text-left">
+                    <!-- 2 para manejar la opacidad /100 -->
+                    <span class="inline-block bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full uppercase tracking-wide">
+                        Admisión 2027 – IESP JULI
+                    </span>
+                    <!-- 6 tamaño de fuentes -->
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+                        ¡Construye tu <span class="text-cyan-300">futuro profesional!</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl mx-auto md:mx-0">
+                        Forma parte del Instituto de Educación Superior Público Juli. Prepárate
+                        mediante una formación profesional técnica de calidad, práctica y orientada
+                        a las demandas actuales del mercado laboral.
+                    </p>
+
+                    <!-- 10 responsive -->
+                    <div class="block md:hidden my-6">
+                        <!-- 14 box shadow sombras -->
+                        <img src="imagen/carreras.png" alt="Estudiantes y tecnología en el IESP Juli" class="w-full max-w-md mx-auto rounded-2xl shadow-2xl">
+                    </div>
+
+                    <!-- 8 flex -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-2">
+                        <!-- 13 transition cambio de color cuando pasamos con el mouse -->
+                        <a href="#carreras" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold px-7 py-3.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5 text-center">
+                            Conoce nuestras carreras
+                        </a>
+                        <a href="#contacto" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-7 py-3.5 rounded-xl transition text-center">
+                            Más información
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 10 responsive -->
+                <div class="hidden md:flex justify-center">
+                    <img src="imagen/carreras.png" alt="Estudiantes y tecnología en el IESP Juli" class="w-full max-w-lg rounded-2xl shadow-2xl border-4 border-white/10">
+                </div>
+            </div>
+        </section>
+
+        <!-- 1 colores / 3 linear de donde empieza hasta donde termina combinaciones -->
+        <section id="nosotros" class="bg-gradient-to-br from-slate-200 via-sky-100 to-cyan-200 text-slate-900 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">¿Por qué estudiar en el IESP JULI?</h2>
+                    <p class="text-slate-700">Respaldo institucional y formación de calidad para tu desarrollo profesional.</p>
+                </div>
+
+                <!-- 9 grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- 2 para manejar la opacidad /100 -->
+                    <article class="bg-slate-900/80 backdrop-blur-sm border border-slate-700/40 p-6 rounded-2xl hover:bg-slate-900/90 transition space-y-3 text-white shadow-sm">
+                        <div class="text-4xl" aria-hidden="true">🏛️</div>
+                        <h3 class="text-lg font-bold text-lime-300">Institución licenciada por el MINEDU</h3>
+                        <p class="text-sm text-slate-200 leading-relaxed">Calidad educativa garantizada bajo los estándares vigentes del Ministerio de Educación.</p>
+                    </article>
+
+                    <article class="bg-slate-900/80 backdrop-blur-sm border border-slate-700/40 p-6 rounded-2xl hover:bg-slate-900/90 transition space-y-3 text-white shadow-sm">
+                        <div class="text-4xl" aria-hidden="true">⏳</div>
+                        <h3 class="text-lg font-bold text-lime-300">Formación profesional en 3 años</h3>
+                        <p class="text-sm text-slate-200 leading-relaxed">Estudios modulares y especializados en tres años para insertarte rápidamente al ámbito laboral.</p>
+                    </article>
+
+                    <article class="bg-slate-900/80 backdrop-blur-sm border border-slate-700/40 p-6 rounded-2xl hover:bg-slate-900/90 transition space-y-3 text-white shadow-sm">
+                        <div class="text-4xl" aria-hidden="true">🎓</div>
+                        <h3 class="text-lg font-bold text-lime-300">Grado de bachiller técnico</h3>
+                        <p class="text-sm text-slate-200 leading-relaxed">Obtención del grado de bachiller técnico, según las condiciones normativas correspondientes.</p>
+                    </article>
+
+                    <article class="bg-slate-900/80 backdrop-blur-sm border border-slate-700/40 p-6 rounded-2xl hover:bg-slate-900/90 transition space-y-3 text-white shadow-sm">
+                        <div class="text-4xl" aria-hidden="true">🛠️</div>
+                        <h3 class="text-lg font-bold text-lime-300">Formación práctica laboral</h3>
+                        <p class="text-sm text-slate-200 leading-relaxed">Formación práctica orientada al mundo laboral con experiencias reales y proyectos aplicados.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5 ancho y alto margin padding -->
+        <section id="carreras" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Carreras Profesionales Admisión 2027</h2>
+                <p class="text-slate-600">Elige tu especialidad y haz clic en «Ver más» para conocer su campo laboral.</p>
+            </div>
+
+            <!-- 9 grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 17 group - grupos -->
+                <article class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden border border-slate-100 flex flex-col">
+                    <!-- 11 position absolute relative depende la ubicacion del codigo padre -->
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="imagen/apsti.jpg" alt="Computación e Informática" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <!-- 1 colores -->
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">1</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-blue-900">Computación e Informática</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Desarrolla competencias en soporte técnico, desarrollo de software, redes y administración de sistemas informáticos.
+                            </p>
+                        </div>
+                        <!-- subgrupo -->
+                        <details class="group/det pt-2 border-t border-slate-100">
+                            <summary class="cursor-pointer list-none font-bold text-sm text-blue-600 hover:text-blue-800 flex items-center justify-between">
+                                <span>Ver más</span>
+                                <span class="group-open/det:rotate-180 transition">▼</span>
+                            </summary>
+                            <div class="mt-3 p-3.5 bg-blue-50 text-slate-700 text-xs leading-relaxed rounded-xl">
+                                <strong class="text-blue-900">Campo laboral:</strong> Áreas de TI, soporte técnico, desarrollo de aplicaciones, administración de redes y emprendimiento digital en empresas públicas y privadas.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- 1 colores -->
+                <article class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden border border-slate-100 flex flex-col">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="imagen/enfermeria.jpg" alt="Enfermería Técnica" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-pink-500 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">2</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-pink-700">Enfermería Técnica</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Adquiere capacidades para brindar atención integral, preventiva y de cuidado básico en salud a pacientes y comunidades.
+                            </p>
+                        </div>
+                        <!-- subgrupo -->
+                        <details class="group/det pt-2 border-t border-slate-100">
+                            <summary class="cursor-pointer list-none font-bold text-sm text-pink-600 hover:text-pink-800 flex items-center justify-between">
+                                <span>Ver más</span>
+                                <span class="group-open/det:rotate-180 transition">▼</span>
+                            </summary>
+                            <div class="mt-3 p-3.5 bg-pink-50 text-slate-700 text-xs leading-relaxed rounded-xl">
+                                <strong class="text-pink-900">Campo laboral:</strong> Hospitales, centros y puestos de salud, clínicas, policlínicos, programas comunitarios y atención domiciliaria.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- 1 colores -->
+                <article class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden border border-slate-100 flex flex-col">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="imagen/pesqueria.jpg" alt="Desarrollo Pesquero y Acuícola" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-sky-500 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">3</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-sky-400">Desarrollo Pesquero y Acuícola</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Aprende técnicas de crianza, manejo sostenible de recursos hidrobiológicos y gestión de cadenas productivas acuícolas.
+                            </p>
+                        </div>
+                        <!-- subgrupo -->
+                        <details class="group/det pt-2 border-t border-slate-100">
+                            <summary class="cursor-pointer list-none font-bold text-sm text-sky-400 hover:text-sky-500 flex items-center justify-between">
+                                <span>Ver más</span>
+                                <span class="group-open/det:rotate-180 transition">▼</span>
+                            </summary>
+                            <div class="mt-3 p-3.5 bg-sky-50 text-slate-700 text-xs leading-relaxed rounded-xl">
+                                <strong class="text-sky-400">Campo laboral:</strong> Centros acuícolas, plantas de procesamiento, proyectos ambientales, cooperativas pesqueras y gestión de recursos hídricos.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- 1 colores -->
+                <article class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden border border-slate-100 flex flex-col">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="imagen/contabilidad.jpg" alt="Contabilidad" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-red-600 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">4</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-red-800">Contabilidad</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Fórmate en registro contable, análisis financiero, costos y normatividad tributaria para la gestión empresarial.
+                            </p>
+                        </div>
+                        <!-- subgrupo -->
+                        <details class="group/det pt-2 border-t border-slate-100">
+                            <summary class="cursor-pointer list-none font-bold text-sm text-red-600 hover:text-red-800 flex items-center justify-between">
+                                <span>Ver más</span>
+                                <span class="group-open/det:rotate-180 transition">▼</span>
+                            </summary>
+                            <div class="mt-3 p-3.5 bg-red-50 text-slate-700 text-xs leading-relaxed rounded-xl">
+                                <strong class="text-red-900">Campo laboral:</strong> Departamentos contables y de finanzas, estudios contables, entidades públicas, MYPES y asesoría administrativa.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- 1 colores -->
+                <article class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden border border-slate-100 flex flex-col">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="imagen/administracion.jpg" alt="Gestión Administrativa" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-orange-500 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">5</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-orange-700">Gestión Administrativa</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Desarrolla habilidades en organización, planificación, logística, atención al cliente y gestión de procesos institucionales.
+                            </p>
+                        </div>
+                        <!-- subgrupo -->
+                        <details class="group/det pt-2 border-t border-slate-100">
+                            <summary class="cursor-pointer list-none font-bold text-sm text-orange-600 hover:text-orange-800 flex items-center justify-between">
+                                <span>Ver más</span>
+                                <span class="group-open/det:rotate-180 transition">▼</span>
+                            </summary>
+                            <div class="mt-3 p-3.5 bg-orange-50 text-slate-700 text-xs leading-relaxed rounded-xl">
+                                <strong class="text-orange-900">Campo laboral:</strong> Áreas administrativas, logística, recursos humanos, atención al usuario y gestión operativa en instituciones públicas y privadas.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- 1 colores -->
+                <article class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden border border-slate-100 flex flex-col">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="imagen/agropecuaria.png" alt="Producción Agropecuaria" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">6</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-emerald-800">Producción Agropecuaria</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Domina técnicas modernas de cultivo, sanidad animal, manejo de suelos y producción agropecuaria sostenible.
+                            </p>
+                        </div>
+                        <!-- subgrupo -->
+                        <details class="group/det pt-2 border-t border-slate-100">
+                            <summary class="cursor-pointer list-none font-bold text-sm text-emerald-600 hover:text-emerald-800 flex items-center justify-between">
+                                <span>Ver más</span>
+                                <span class="group-open/det:rotate-180 transition">▼</span>
+                            </summary>
+                            <div class="mt-3 p-3.5 bg-emerald-50 text-slate-700 text-xs leading-relaxed rounded-xl">
+                                <strong class="text-emerald-900">Campo laboral:</strong> Fundos y empresas agropecuarias, proyectos de desarrollo rural, asistencia técnica agrícola y ganadera, y emprendimientos propios.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 5 ancho y alto margin padding -->
+        <section id="requisitos" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- 12 border radius -->
+            <div class="bg-slate-200 rounded-3xl shadow-lg border border-slate-300 p-8 sm:p-12">
+                <div class="text-center mb-10 space-y-2">
+                    <h2 class="text-3xl font-extrabold text-slate-900">Requisitos de Admisión 2027</h2>
+                    <p class="text-slate-600">Reúne los siguientes requisitos para participar en el proceso de admisión.</p>
+                </div>
+
+                <!-- 9 grid -->
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+                    <!-- 8 flex -->
+                    <li class="flex items-center gap-4 p-4 bg-slate-100 rounded-2xl border border-slate-300">
+                        <span class="text-2xl shrink-0" aria-hidden="true">🎓</span>
+                        <span class="font-medium text-slate-800">Haber culminado la educación secundaria.</span>
+                    </li>
+                    <li class="flex items-center gap-4 p-4 bg-slate-100 rounded-2xl border border-slate-300">
+                        <span class="text-2xl shrink-0" aria-hidden="true">🪪</span>
+                        <span class="font-medium text-slate-800">Presentar documento de identidad.</span>
+                    </li>
+                    <li class="flex items-center gap-4 p-4 bg-slate-100 rounded-2xl border border-slate-300">
+                        <span class="text-2xl shrink-0" aria-hidden="true">📝</span>
+                        <span class="font-medium text-slate-800">Realizar la inscripción al proceso de admisión.</span>
+                    </li>
+                    <li class="flex items-center gap-4 p-4 bg-slate-100 rounded-2xl border border-slate-300">
+                        <span class="text-2xl shrink-0" aria-hidden="true">✅</span>
+                        <span class="font-medium text-slate-800">Cumplir con las disposiciones establecidas por la institución.</span>
+                    </li>
+                </ul>
+
+                <div class="text-center">
+                    <a href="#contacto" class="inline-block bg-blue-700 hover:bg-amber-400 text-white hover:text-slate-950 font-bold px-8 py-3.5 rounded-xl shadow-md transition">
+                        Consultar proceso de admisión
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-16 bg-slate-100 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+                    <h2 class="text-3xl font-extrabold text-slate-900">Contacto y Ubicación</h2>
+                    <p class="text-slate-600">Comunícate con nosotros o visítanos en nuestra sede institucional.</p>
+                </div>
+
+                <!-- 10 responsive -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 space-y-6">
+                        <div>
+                            <h3 class="text-sm font-bold uppercase tracking-wider text-blue-700">Dirección institucional</h3>
+                            <p class="text-slate-800 font-medium mt-1">Av. Alfonso Ugarte N° 1064, Juli – Chucuito – Puno</p>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold uppercase tracking-wider text-blue-700">Número de contacto</h3>
+                            <p class="mt-1"><a href="tel:+51928817325" class="text-lg font-bold text-slate-900 hover:text-blue-700">928 817 325</a></p>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold uppercase tracking-wider text-blue-700">Correo electrónico</h3>
+                            <p class="mt-1"><a href="mailto:informes@iespjuli.edu.pe" class="text-slate-800 font-medium hover:text-blue-700 underline">informes@iespjuli.edu.pe</a></p>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold uppercase tracking-wider text-blue-700 mb-3">Redes sociales</h3>
+                            <!-- 8 flex -->
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://wa.me/51928817325" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-semibold rounded-xl border border-emerald-200 transition">
+                                    <img src="imagen/whatsapp.png" alt="WhatsApp" class="w-5 h-5 object-contain">
+                                    <span>WhatsApp</span>
+                                </a>
+                                <a href="https://www.facebook.com/iespjuli" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2 bg-blue-50 hover:bg-blue-100 text-blue-800 font-semibold rounded-xl border border-blue-200 transition">
+                                    <img src="imagen/facebook.png" alt="Facebook" class="w-5 h-5 object-contain">
+                                    <span>Facebook</span>
+                                </a>
+                                <a href="https://www.tiktok.com/@iespjuli" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold rounded-xl border border-slate-300 transition">
+                                    <img src="imagen/tiktok.jpg" alt="TikTok" class="w-5 h-5 object-contain rounded">
+                                    <span>TikTok</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-3xl shadow-sm border border-slate-200">
+                        <!-- 5 ancho y alto margin padding -->
+                        <img src="imagen/ubicacion.jpg" alt="Mapa referencial de ubicación del IESP Público Juli" class="w-full h-72 object-cover rounded-2xl">
+                        <p class="text-xs text-slate-500 text-center mt-3">Ubicación referencial: Av. Alfonso Ugarte N° 1064, Juli.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 1 colores -->
+    <footer class="bg-slate-950 text-slate-300 py-12">
+        <!-- 8 flex -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left space-y-1">
+                <h3 class="text-lg font-bold text-white">Instituto de Educación Superior Público Juli</h3>
+                <p class="text-amber-400 font-semibold text-sm">Admisión 2027</p>
+                <p class="text-xs text-slate-400">© 2027 Instituto de Educación Superior Público Juli. Todos los derechos reservados.</p>
+            </div>
+
+            <div class="flex flex-col items-center md:items-end gap-3">
+                <span class="text-sm font-bold text-white">Redes Sociales</span>
+                <div class="flex items-center gap-4">
+                    <!-- 13 transition cambio de color cuando pasamos con el mouse -->
+                    <a href="https://wa.me/51928817325" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="hover:scale-110 transition">
+                        <img src="imagen/whatsapp.png" alt="WhatsApp" class="w-8 h-8 object-contain">
+                    </a>
+                    <a href="https://www.facebook.com/iespjuli" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:scale-110 transition">
+                        <img src="imagen/facebook.png" alt="Facebook" class="w-8 h-8 object-contain">
+                    </a>
+                    <a href="https://www.tiktok.com/@iespjuli" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="hover:scale-110 transition">
+                        <img src="imagen/tiktok.jpg" alt="TikTok" class="w-8 h-8 object-contain rounded-full">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
